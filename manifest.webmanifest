@@ -1,0 +1,18 @@
+{
+  "name": "2026 KYSPC 중고등부 겨울 수련회 중보기도",
+  "short_name": "중보기도",
+  "description": "2026 KYSPC 중고등부 겨울 수련회를 위한 「이날 기도로 중보하겠습니다」 중보기도 신청",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f2440",
+  "theme_color": "#0f2440",
+  "icons": [
+    { "src": "assets/icons/icon-96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
