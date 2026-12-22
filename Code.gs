@@ -1,5 +1,5 @@
 /**
- * KYSPC 「중고등부 겨울 수련회 중보기도」 — Google Sheets + Apps Script 웹앱
+ * KYSPC 「중고등부 겨울 수련회 합심기도」 — Google Sheets + Apps Script 웹앱
  *
  * 시트
  *  - Config       : key | value  (title, subtitle, badge, buttonText, prayerTitle, dates)
@@ -50,10 +50,10 @@ var DEFAULT_DATES = [
 ];
 
 var DEFAULT_CONFIG = {
-  title: '2026 중고등부 겨울 수련회 중보기도',
+  title: '2026 중고등부 겨울 수련회 합심기도',
   subtitle: '12월 27일(주일) – 30일(수) · 함께 기도로 동역해요',
   badge: 'KYSPC YOUTH GROUP',
-  buttonText: '이날 기도로 중보하겠습니다',
+  buttonText: '이날 합심기도로 함께하겠습니다',
   prayerTitle: '함께 드릴 기도제목'
 };
 
@@ -210,7 +210,7 @@ function signup_(params) {
 
   var conf = readConfig_();
   var dates = parseDatesParam_(firstParam_(params, ['dates', 'date', 'Dates', 'Date']));
-  if (!dates.length) return { ok: false, error: '기도로 중보할 날짜를 하나 이상 골라 주세요.' };
+  if (!dates.length) return { ok: false, error: '합심기도할 날짜를 하나 이상 골라 주세요.' };
   for (var d = 0; d < dates.length; d++) {
     if (!findConfigDate_(conf.dates, dates[d])) {
       return { ok: false, error: '지금 신청할 수 없는 날짜입니다: ' + dates[d] };

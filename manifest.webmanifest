@@ -1,7 +1,7 @@
 {
-  "name": "2026 KYSPC 중고등부 겨울 수련회 중보기도",
-  "short_name": "중보기도",
-  "description": "2026 KYSPC 중고등부 겨울 수련회를 위한 「이날 기도로 중보하겠습니다」 중보기도 신청",
+  "name": "2026 KYSPC 중고등부 겨울 수련회 합심기도",
+  "short_name": "합심기도",
+  "description": "2026 KYSPC 중고등부 겨울 수련회를 위한 「이날 합심기도로 함께하겠습니다」 합심기도 신청",
   "lang": "ko",
   "start_url": "./index.html",
   "scope": "./",

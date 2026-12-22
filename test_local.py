@@ -94,9 +94,9 @@ async def admin_ui_tests(page):
     await page.click('[data-act="cfg-save"]')
     await page.wait_for_function("document.getElementById('heroTitle').textContent === 'UI 설정 테스트'", timeout=30000)
     print("config UI save ok, heroTitle:", await page.locator('#heroTitle').inner_text())
-    await page.fill('#cfgTitle', '2026 중고등부 겨울 수련회 중보기도')
+    await page.fill('#cfgTitle', '2026 중고등부 겨울 수련회 합심기도')
     await page.click('[data-act="cfg-save"]')
-    await page.wait_for_function("document.getElementById('heroTitle').textContent === '2026 중고등부 겨울 수련회 중보기도'", timeout=30000)
+    await page.wait_for_function("document.getElementById('heroTitle').textContent === '2026 중고등부 겨울 수련회 합심기도'", timeout=30000)
     print("config restored via UI")
 
     # 기도제목 추가 → 삭제

@@ -1,15 +1,15 @@
-# 2026 KYSPC 중고등부 겨울 수련회 중보기도
+# 2026 KYSPC 중고등부 겨울 수련회 합심기도
 
-코이노스영생장로교회(KYSPC) 중고등부 겨울 수련회를 위한 **「이날 기도로 중보하겠습니다」** 중보기도 신청 웹앱입니다.
+코이노스영생장로교회(KYSPC) 중고등부 겨울 수련회를 위한 **「이날 합심기도로 함께하겠습니다」** 합심기도 신청 웹앱입니다.
 
 - 성도용 페이지: <https://pd15015.github.io/Kyspc-prayer/>
 - 백엔드(Apps Script 웹앱): `https://script.google.com/macros/s/AKfycbyP2Av39E0MO3v8EQuhdR3NapHzD0h7hjxkuoOU45fmHAfJDK0tt2i2Nt08JmKm338/exec`
-- 구글 시트: <https://docs.google.com/spreadsheets/d/1YfKFjoH5R8ttUgCYEqJvU2Uz-uTZCQwbc2uKZGsbTew/edit> (`KYSPC 중고등부 수련회 중보기도`, `pd@kychurch.com`)
+- 구글 시트: <https://docs.google.com/spreadsheets/d/1YfKFjoH5R8ttUgCYEqJvU2Uz-uTZCQwbc2uKZGsbTew/edit> (`KYSPC 중고등부 수련회 합심기도`, `pd@kychurch.com`)
 - 관리자 PIN: 시트 `Settings` 탭의 `admin_pin` (배포본 시트에 설정되어 있음)
 
 ## 기능
 
-- **중보 기도 신청** — 이름, 날짜(여러 날 동시 선택 가능), 짧은 기도 한마디(선택)를 적고 「이날 기도로 중보하겠습니다 🙏」 버튼으로 신청합니다.
+- **합심 기도 신청** — 이름, 날짜(여러 날 동시 선택 가능), 짧은 기도 한마디(선택)를 적고 「이날 합심기도로 함께하겠습니다 🙏」 버튼으로 신청합니다.
 - **날짜별 현황판** — `전체 보기`와 날짜(`12/27(주일)` …) 탭으로 나누어, 각 날짜에 신청한 모든 분의 이름과 기도 한마디를 보여 줍니다. 같은 이름·같은 날짜의 중복 신청은 서버에서 막습니다.
 - **내 신청 취소** — 이 브라우저에서 신청한 항목(`ClientToken` 일치)에는 작은 `취소` 버튼이 붙습니다.
 - **함께 드릴 기도제목** — 전체 공통(`ALL`) 기도제목과 선택한 날짜의 기도제목을 보여 줍니다.

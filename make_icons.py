@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""KYSPC 중고등부 수련회 중보기도 앱 아이콘 생성 (icon-512, icon-192, apple-touch-icon).
+"""KYSPC 중고등부 수련회 합심기도 앱 아이콘 생성 (icon-512, icon-192, apple-touch-icon).
 
 실행: python3 work/kyspc-prayer/make_icons.py
 입력: assets/kyspc-logo.png (흰색 로고), 시스템 NotoColorEmoji · NotoSansCJKkr
@@ -94,7 +94,7 @@ def build_icon(size=512, scale=1.0):
 
     # 4) 라벨
     d = ImageDraw.Draw(base)
-    label = "중보기도"
+    label = "합심기도"
     font = ImageFont.truetype(KR_FONT, 56)
     bbox = d.textbbox((0, 0), label, font=font, stroke_width=2)
     tw = bbox[2] - bbox[0]
