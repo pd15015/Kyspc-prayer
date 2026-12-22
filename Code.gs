@@ -9,13 +9,13 @@
  *
  * API (GET · POST 모두 지원, GET 에 callback=함수명 을 주면 JSONP)
  *  - ?api=list                                   → { ok, config, dates, prayerTopics, signups, serverTime }
- *  - ?api=admin_list&pin=15015                   → list 와 같은 내용(관리자 확인용)
+ *  - ?api=admin_list&pin=<PIN>                   → list 와 같은 내용(관리자 확인용)
  *  - ?api=signup&name=..&dates=2026-12-27,2026-12-28&note=..&token=..   (POST JSON 가능)
- *  - ?api=cancel&id=..&token=..   (또는 &pin=15015)               → Status = cancelled
- *  - ?api=saveConfig&pin=15015&title=..&subtitle=..&badge=..&buttonText=..&prayerTitle=..&dates=..
- *  - ?api=saveTopic&pin=15015&date=ALL|2026-12-27&text=..&id=..   → 추가 / 수정
- *  - ?api=deleteTopic&pin=15015&id=..                             → Status = deleted
- *  - ?api=admin_purge&pin=15015                                   → cancelled 신청 행 정리
+ *  - ?api=cancel&id=..&token=..   (또는 &pin=<PIN>)               → Status = cancelled
+ *  - ?api=saveConfig&pin=<PIN>&title=..&subtitle=..&badge=..&buttonText=..&prayerTitle=..&dates=..
+ *  - ?api=saveTopic&pin=<PIN>&date=ALL|2026-12-27&text=..&id=..   → 추가 / 수정
+ *  - ?api=deleteTopic&pin=<PIN>&id=..                             → Status = deleted
+ *  - ?api=admin_purge&pin=<PIN>                                   → cancelled 신청 행 정리
  *
  * 초기값(수련회 날짜·문구·기도제목)은 아래 DEFAULT_* 상수에 있고,
  * 배포 후에는 시트 Config / PrayerTopics 탭이나 앱의 관리자 화면에서 바꾸면 된다.
@@ -32,7 +32,7 @@ var TOPIC_HEADERS = ['ID', 'Date', 'Text', 'SortOrder', 'Status'];
 var SIGNUP_HEADERS = ['ID', 'CreatedAt', 'Date', 'Name', 'Note', 'ClientToken', 'Status'];
 var SETTINGS_HEADERS = ['key', 'value'];
 
-var DEFAULT_ADMIN_PIN = '15015';   // 배포본 전용 값. 시트 Settings.admin_pin 이 우선.
+var DEFAULT_ADMIN_PIN = 'ADMIN_PIN_HERE';   // 공개 저장소용 자리표시자. 실제 값은 시트 Settings.admin_pin 에 있다.
 var MAX_NAME = 30;
 var MAX_NOTE = 200;
 var MAX_TOKEN = 80;
